@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "522056546567",
+    "project_id": "jadeedi-idroidlab",
+    "storage_bucket": "jadeedi-idroidlab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:522056546567:android:65e65a9a62cc4afb386da2",
+        "android_client_info": {
+          "package_name": "com.idroidlab.jadeedi"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "522056546567-t0ga8v2mpgoccncpicdamema8kn87050.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4c2q_XDXYE9Tdi6Z283PKuyUT38W6Wz4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "522056546567-t0ga8v2mpgoccncpicdamema8kn87050.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

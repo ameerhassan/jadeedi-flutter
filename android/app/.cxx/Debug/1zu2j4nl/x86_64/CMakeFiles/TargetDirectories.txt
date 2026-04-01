@@ -1,0 +1,2 @@
+D:/Android/AndroidProjects/jadeedi-flutter/android/app/.cxx/Debug/1zu2j4nl/x86_64/CMakeFiles/edit_cache.dir
+D:/Android/AndroidProjects/jadeedi-flutter/android/app/.cxx/Debug/1zu2j4nl/x86_64/CMakeFiles/rebuild_cache.dir
